@@ -1,0 +1,5 @@
+{
+  "name": "H5P to HTML Magic",
+  "description": "An intelligent tool to extract, analyze, and convert H5P interactive content into clean, modern, and responsive HTML/React components using the power of Gemini 3 Pro.",
+  "requestFramePermissions": []
+}
